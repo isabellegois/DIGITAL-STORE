@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Digital Store - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .custom-shadow {
+        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+      }
+    </style>
+  </head>
+  <body class="min-h-dvh bg-white text-[#2A2A2A]">
+    <header class="w-full border-b border-[#EEEEEE] bg-white">
+      <div class="mx-auto max-w-[1120px] px-4">
+        <div class="flex h-[76px] items-center justify-between gap-4">
+          <div class="flex min-w-0 flex-1 items-center gap-6">
+            <a
+              href="./index.html"
+              class="flex items-center gap-2"
+              aria-label="Digital Store - Início"
+            >
+              <img src="logo.png" alt="logo" />
+            </a>
+
+            <div class="hidden min-w-0 flex-1 items-center md:flex">
+              <label
+                class="relative inline-flex w-full max-w-[520px] items-center"
+              >
+                <span
+                  class="pointer-events-none absolute left-3 text-[#999999] text-sm"
+                  >⌕</span
+                >
+                <input
+                  type="text"
+                  placeholder="Pesquisar produto..."
+                  class="w-full rounded-md border border-[#E5E5E5] bg-[#F5F5F5] pl-9 pr-10 py-2 text-sm placeholder:text-[#9A9A9A] outline-none focus:border-[#C92071]"
+                />
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <a
+              href="#"
+              class="hidden text-sm text-[#474747] hover:text-[#C92071] md:inline-block"
+              >Cadastre-se</a
+            >
+            <a
+              href="#"
+              class="hidden rounded-md bg-[#C92071] px-4 py-2 text-sm font-semibold text-white md:inline-block"
+              >Entrar</a
+            >
+
+            <div class="relative">
+              <button
+                class="relative inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#E9E9E9] text-[#C92071] hover:bg-[#FFF2F8]"
+                aria-label="Abrir carrinho"
+              >
+                <img src=".//Group 53571.png" alt="Ícone do carrinho" />
+                <span
+                  class="absolute -right-1 -top-1 inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-[#C92071] px-1 text-[11px] font-bold text-white"
+                  >2</span
+                >
+              </button>
+              <div
+                class="absolute right-0 top-[77px] z-50 w-[315px] rounded-md border border-[#F0F0F0] bg-white custom-shadow"
+              >
+                <div class="border-b border-[#F3F3F3] px-[30px] py-3">
+                  <p class="text-[14px] font-semibold text-[#2A2A2A]">
+                    Meu Carrinho
+                  </p>
+                </div>
+                <ul class="max-h-[240px] space-y-5 overflow-auto px-[30px] py-[30px]">
+                  <li class="flex items-center gap-5">
+                    <img
+                      src=".//nike.png"
+                      alt="Tênis nike"
+                      class="h-12 w-16 rounded-md bg-[#F5F5F5] object-cover"
+                    />
+                    <div class="min-w-0 flex-1">
+                      <p
+                        class="truncate text-[13px] font-medium text-[#2A2A2A]"
+                      >
+                        Tênis Nike Revolution 6 Next Nature Masculino
+                      </p>
+                      <div class="mt-1 flex items-center gap-2">
+                        <span class="text-[13px] font-semibold text-[#2A2A2A]"
+                          >R$ 219,00</span
+                        >
+                        <span class="text-[12px] text-[#B3B3B3] line-through"
+                          >R$ 299,00</span
+                        >
+                      </div>
+                    </div>
+                  </li>
+                  <li class="flex items-center gap-5">
+                    <img
+                      src=".//nike.png"
+                      alt="Tênis miniatura"
+                      class="h-12 w-16 rounded-md bg-[#F5F5F5] object-cover"
+                    />
+                    <div class="min-w-0 flex-1">
+                      <p
+                        class="truncate text-[13px] font-medium text-[#2A2A2A]"
+                      >
+                        Tênis Nike Revolution 6 Next Nature Masculino
+                      </p>
+                      <div class="mt-1 flex items-center gap-2">
+                        <span class="text-[13px] font-semibold text-[#2A2A2A]"
+                          >R$ 219,00</span
+                        >
+                        <span class="text-[12px] text-[#B3B3B3] line-through"
+                          >R$ 299,00</span
+                        >
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+                <div class="border-t border-[#F3F3F3] px-[30px] py-3">
+                  <div class="flex items-center justify-between">
+                    <span class="text-sm text-[#6B6B6B]">Valor total:</span>
+                    <span class="text-sm font-semibold text-[#C92071]"
+                      >R$ 219,00</span
+                    >
+                  </div>
+                  <div class="mt-3 flex items-center justify-between gap-2">
+                    <button
+                      class="text-sm text-[#6B6B6B] underline underline-offset-2 hover:text-[#C92071]"
+                    >
+                      Esvaziar
+                    </button>
+                    <a
+                      href="./checkout.html"
+                      class="inline-flex rounded-md bg-[#C92071] px-4 py-2 text-sm font-semibold text-white hover:brightness-105"
+                      >Ver Carrinho</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <details class="relative md:hidden">
+              <summary class="list-none">
+                <button
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#E9E9E9]"
+                  aria-label="Abrir menu"
+                >
+                  ☰
+                </button>
+              </summary>
+              <nav
+                class="absolute right-0 top-12 z-40 w-[260px] rounded-md border border-[#EFEFEF] bg-white p-4 shadow-md"
+              >
+                <a
+                  href="./index.html"
+                  class="block py-2 text-sm font-medium text-[#C92071]"
+                  >Home</a
+                >
+                <a href="#" class="block py-2 text-sm text-[#474747]"
+                  >Produtos</a
+                >
+                <a href="#" class="block py-2 text-sm text-[#474747]"
+                  >Categorias</a
+                >
+                <a href="#" class="block py-2 text-sm text-[#474747]"
+                  >Meus Pedidos</a
+                >
+                <div class="mt-2 flex items-center gap-3">
+                  <a href="#" class="text-sm text-[#474747]">Cadastre-se</a>
+                  <a
+                    href="#"
+                    class="inline-flex rounded-md bg-[#C92071] px-4 py-2 text-sm font-semibold text-white"
+                    >Entrar</a
+                  >
+                </div>
+                <div class="mt-3">
+                  <label class="relative inline-flex w-full items-center">
+                    <span
+                      class="pointer-events-none absolute left-3 text-[#999999] text-sm"
+                      >⌕</span
+                    >
+                    <input
+                      type="text"
+                      placeholder="Pesquisar produto..."
+                      class="w-full rounded-md border border-[#E5E5E5] bg-[#F5F5F5] pl-9 pr-10 py-2 text-sm placeholder:text-[#9A9A9A] outline-none"
+                    />
+                  </label>
+                </div>
+              </nav>
+            </details>
+          </div>
+        </div>
+
+        <div class="hidden md:block border-t border-[#EEEEEE]">
+          <nav class="flex items-center gap-6 py-4">
+            <a href="./index.html" class="text-sm font-medium text-[#C92071]"
+              >Home</a
+            >
+            <a href="#" class="text-sm text-[#474747] hover:text-[#C92071]"
+              >Produtos</a
+            >
+            <a href="#" class="text-sm text-[#474747] hover:text-[#C92071]"
+              >Categorias</a
+            >
+            <a href="#" class="text-sm text-[#474747] hover:text-[#C92071]"
+              >Meus Pedidos</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="border-b border-[#EEEEEE] bg-[#FbFbFb]">
+      <div
+        class="mx-auto grid max-w-[1120px] grid-cols-1 items-center gap-10 px-4 py-10 md:grid-cols-2 md:py-14"
+      >
+        <div class="order-2 md:order-1">
+          <p class="text-sm font-semibold text-[#F6AA1C]">
+            Melhores ofertas personalizadas
+          </p>
+          <h1
+            class="mt-2 text-[40px] leading-tight font-extrabold text-[#2A2A2A] md:text-[56px]"
+          >
+            Queima de<br />estoque Nike 🔥
+          </h1>
+          <p
+            class="mt-4 max-w-[520px] text-[15px] leading-relaxed text-[#6B6B6B]"
+          >
+            Consequat culpa exercitation mollit nisi excepteur do tempor laboris
+            eiusmod irure consectetur.
+          </p>
+          <div class="mt-6">
+            <button
+              href="#"
+              class="inline-flex rounded-md bg-[#C92071] px-6 py-3 text-[15px] font-semibold text-white shadow-[0_8px_24px_rgba(201,32,113,0.25)] hover:brightness-105"
+            >
+              Ver Ofertas
+            </button>
+          </div>
+          <div class="mt-10 flex justify-center gap-2 ">
+            <img src=".//Group 53582.png" alt="">
+          </div>
+        </div>
+        <div class="order-1 flex justify-center md:order-2 rotate-[-12deg]">
+          <img
+            src=".//nike.png"
+            alt="Tênis Nike destaque"
+            class="h-auto w-full max-w-[560px] rounded-xl bg-[#FbFbFb] object-cover -rotate-20"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white">
+      <div class="mx-auto max-w-[1120px] px-4 py-10">
+        <div
+          class="font-bold text-[24px] leading-[38px] px-6 py-4 text-left text-sm text-[#474747]"
+        >
+          Coleções em destaque
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
